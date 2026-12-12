@@ -33,8 +33,6 @@ Industrial equipment monitoring and energy-efficiency project.
 
 ## 🛠️ Technologies
 
-Add only technologies you have genuinely used:
-
 - Languages: Python, JavaScript, TypeScript
 - Frontend: React, HTML, CSS
 - Backend: Node.js
