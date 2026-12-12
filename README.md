@@ -9,12 +9,12 @@ I enjoy turning ideas into working prototypes and continuously improving my engi
 ## 🚀 Featured Projects
 
 ### AETHERION
-AI-powered strategic scenario simulation application.
+An AI-powered Strategic Intelligence OS exploring scenario simulation and strategic decision-making.
 
 [View Project](https://github.com/revanth2444-cmyk/AETHERION-)
 
 ### Career Simulation
-An application exploring career paths and interactive career experiences.
+An interactive application for exploring career paths and simulating career-related experiences.
 
 [Explore Repositories](https://github.com/revanth2444-cmyk?tab=repositories)
 
