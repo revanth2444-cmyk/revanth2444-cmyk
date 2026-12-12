@@ -1,61 +1,57 @@
-
 # Hi, I'm Revanth Kumar Varakala 👋
 
 ### B.Tech Student | AI & Full-Stack Developer | Technology Enthusiast
 
-I'm a student developer interested in building practical technology solutions that solve real-world problems.
+I'm a student developer passionate about building practical technology solutions using AI, software development, and emerging technologies.
 
-I enjoy exploring Artificial Intelligence, software development, automation, and emerging technologies.
+I enjoy turning ideas into working prototypes and continuously improving my engineering skills.
 
-## 🚀 What I'm Working On
+## 🚀 Featured Projects
 
-- Building AI-powered applications and software solutions.
-- Exploring full-stack web development.
-- Developing technology prototypes and real-world projects.
-- Learning about AI, automation, and intelligent systems.
+### AETHERION
+AI-powered strategic scenario simulation application.
+
+[View Project](https://github.com/revanth2444-cmyk/AETHERION-)
+
+### Career Simulation
+An application exploring career paths and interactive career experiences.
+
+[Explore Repositories](https://github.com/revanth2444-cmyk?tab=repositories)
+
+### ORVEX
+Industrial equipment monitoring and energy-efficiency project.
+
+*Repository and prototype documentation in development.*
 
 ## 💻 Technical Interests
 
-- Artificial Intelligence & Machine Learning
+- Artificial Intelligence
 - Full-Stack Development
-- Python Programming
-- JavaScript & TypeScript
-- React & Node.js
+- Software Engineering
 - IoT and Intelligent Systems
+- Quantum Computing and Cybersecurity
 
 ## 🛠️ Technologies
 
-Add technologies here that you have actually used in your projects.
+Add only technologies you have genuinely used:
 
 - Languages: Python, JavaScript, TypeScript
 - Frontend: React, HTML, CSS
 - Backend: Node.js
 - Tools: Git, GitHub, VS Code
 
-## 🌟 Featured Projects
-
-### AETHERION
-AI-powered strategic scenario simulation project.
-
-[View Repository](https://github.com/revanth2444-cmyk/AETHERION-)
-
-### Career Simulation
-An application focused on career exploration and simulation.
-
-Explore my repositories for more projects.
-
 ## 🎯 Current Goals
 
 - Build impactful AI-powered applications.
-- Improve my software engineering skills.
 - Participate in hackathons and developer communities.
-- Collaborate with developers to solve meaningful problems.
+- Collaborate with developers on real-world problems.
+- Improve my software engineering skills.
 
 ## 📫 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/revanth-kumar-varakala-a6a074391/
-- GitHub: https://github.com/revanth2444-cmyk
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/revanth-kumar-varakala-a6a074391/)
+- GitHub: [My GitHub](https://github.com/revanth2444-cmyk)
 
 ---
 
-*Learning, building, experimenting, and improving every day.*
+*Learning. Building. Experimenting. Improving.*
